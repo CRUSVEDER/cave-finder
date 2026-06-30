@@ -1,0 +1,39 @@
+# Build artifacts
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.ilk
+*.pdb
+*.exp
+*.tlog
+*.idb
+*.res
+*.pch
+*.manifest
+
+# Application generated files
+config.ini
+caves.csv
+
+# Visual Studio specific files
+.vs/
+*.user
+*.suo
+*.db
+*.ipch
+Debug/
+Release/
+x64/
+x86/
+/out/
+/build/
+
+# VS Code specific files
+.vscode/
+
+# Other temporary files
+*.log
+*.tmp
+*.bak
